@@ -1,0 +1,24 @@
+schema_version: 1
+kind: question-attributes
+data:
+  question_types:
+    - {name: WEB, parent_name: null, position: 0}
+    - {name: PWN, parent_name: null, position: 0}
+    - {name: MISC, parent_name: null, position: 0}
+    - {name: 逆向, parent_name: null, position: 0}
+  knowledge_points: []
+  manifest_difficulty_numbers:
+    - {number: 1, code: EASY}
+    - {number: 2, code: MEDIUM}
+    - {number: 3, code: HARD}
+  difficulties:
+    - {code: EASY-1, name: 简单偏低, position: 0}
+    - {code: EASY, name: 简单, position: 1}
+    - {code: EASY+1, name: 简单偏高, position: 2}
+    - {code: MEDIUM-1, name: 中等偏低, position: 3}
+    - {code: MEDIUM, name: 中等, position: 4}
+    - {code: MEDIUM+1, name: 中等偏高, position: 5}
+    - {code: HARD-1, name: 困难偏低, position: 6}
+    - {code: HARD, name: 困难, position: 7}
+    - {code: HARD+1, name: 困难偏高, position: 8}
+  legacy_difficulties: []

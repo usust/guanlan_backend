@@ -1,0 +1,1 @@
+ALTER TABLE subtasks ADD COLUMN flag_text TEXT NOT NULL DEFAULT '';
